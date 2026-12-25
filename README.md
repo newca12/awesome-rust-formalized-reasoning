@@ -867,6 +867,7 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [Xinyi Wan](https://github.com/rikosellic) - vostd.
 - [John Wang](https://github.com/jzw2) - rust-metamath.
 - [Shuxian Wang](https://github.com/wsx-ucb) - QED Prover.
+- [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - zero-dependency Rust neuro-symbolic safety-envelope constraint verifier and QUBO solver with C-ABI FFI for real-time control loops.
 - [Max Willsey](https://www.mwillsey.com) - egg, egglog.
 - [Ivo Wingelaar](https://github.com/IvoWingelaar) - compiler, mmb-binutils, mmb-parser, mmb-types, The Trivial Metamath Zero kernel, Verifier.
 - [Jan Winkelmann](https://github.com/keks) - smtlib-syntax.
