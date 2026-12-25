@@ -181,6 +181,7 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [prover](https://github.com/varqox/prover) :skull: - first-order logic prover.
 - [prover(2)](https://github.com/mverleg/prover) :baby_chick::zzz: - experiment with integer relation prover.
 - [QED Prover](https://github.com/qed-solver/prover) :star:[:lab_coat:](https://www.vldb.org/pvldb/vol11/p1482-chu.pdf) - reimplementation of the Cosette prover in Rust.
+- [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - zero-dependency Rust neuro-symbolic safety-envelope constraint verifier and QUBO solver with C-ABI FFI for real-time control loops.
 - [reachability_solver](https://github.com/advancedresearch/reachability_solver) [:package:](https://crates.io/crates/reachability_solver) - linear reachability solver for directional edges.
 - [relsat-rs](https://github.com/mmaroti/relsat-rs) :baby_chick: - Experiments with  provers.
 - [Rustplex](https://github.com/mohsenpakzad/rustplex) [:package:](https://crates.io/crates/rustplex) - a linear programming solver based on the Simplex algorithm.
@@ -867,7 +868,6 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [Xinyi Wan](https://github.com/rikosellic) - vostd.
 - [John Wang](https://github.com/jzw2) - rust-metamath.
 - [Shuxian Wang](https://github.com/wsx-ucb) - QED Prover.
-- [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - zero-dependency Rust neuro-symbolic safety-envelope constraint verifier and QUBO solver with C-ABI FFI for real-time control loops.
 - [Max Willsey](https://www.mwillsey.com) - egg, egglog.
 - [Ivo Wingelaar](https://github.com/IvoWingelaar) - compiler, mmb-binutils, mmb-parser, mmb-types, The Trivial Metamath Zero kernel, Verifier.
 - [Jan Winkelmann](https://github.com/keks) - smtlib-syntax.
