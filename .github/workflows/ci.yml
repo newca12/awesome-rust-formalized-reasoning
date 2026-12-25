@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Nix
+        uses: cachix/install-nix-action@v31
+        with:
+          extra_nix_config: |
+            experimental-features = nix-command flakes
+
+      - name: Check flake formatting
+        run: nix fmt -- --check flake.nix
+
+      - name: Check flake
+        run: nix flake check
+
+      - name: Check Rust formatting
+        run: nix develop --command cargo fmt --all -- --check
+
+      - name: Run Clippy
+        run: nix develop --command cargo clippy --locked --all-targets -- -D warnings
+
+      - name: Run tests
+        run: nix develop --command cargo test --locked --all-targets
+
+      - name: Lint README
+        run: nix develop --command cargo run --locked --quiet -- lint
+
+      - name: Check README ordering
+        run: nix develop --command cargo run --locked --quiet -- sort --check

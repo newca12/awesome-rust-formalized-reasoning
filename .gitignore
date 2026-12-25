@@ -1,0 +1,4 @@
+/target
+
+# Local Nix environment
+.direnv/
