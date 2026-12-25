@@ -45,7 +45,7 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 
 ## Legend
 
-- Actively maintened :fire:
+- Actively maintained :fire:
 - Announcement :loudspeaker:
 - Archived :skull:
 - Benchmark :watch:
@@ -92,24 +92,23 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [CreuSAT](https://github.com/sarsko/CreuSAT) :star: - formally verified SAT solver verified with Creusot.
 - [Debug-SAT](https://github.com/advancedresearch/debug_sat) [:package:](https://crates.io/crates/debug_sat):zzz: - debuggable automatic theorem prover for boolean satisfiability problems (SAT).
 - [dpll-sat](https://github.com/snsinfu/dpll-sat) :zzz: - naïve SAT solver implementing the classic DPLL algorithm.
-- [DRSAT](https://github.com/danielschemmel/drsat) - Daniel's Rusty SAT solver.
+- [DRSAT](https://github.com/danielschemmel/drsat) - rusty SAT solver by Daniel.
 - [logiq](https://github.com/CoCoSol007/logiq) [:package:](https://crates.io/crates/logiq) - a Domain-Specific Language for SAT Solving and a solver using advanced SAT solving algorithms.
 - [lutrix](https://github.com/arata-nvm/lutrix) :zzz: - SAT/SMT Solver.
 - [m2cSMT](https://gitlab.com/pierre.carbonnelle/m2csmt) [:package:](https://crates.io/crates/m2csmt) - solver of non-linear (in)equations encoded in a subset of the SMT-Lib format.
 - [microsat](https://github.com/RobScheidegger/microsat) [:package:](https://crates.io/crates/microsat) - tiny DPLL SAT-solver.
 - [minisat-rust](https://github.com/mishun/minisat-rust) :star::zzz: - experimental minisat SAT solver.
-- [msat](https://github.com/solhop/msat) [:package:](https://crates.io/crates/msat):skull: - MaxSAT Solver.
+- [msat](https://github.com/solhop/msat) [:package:](https://crates.io/crates/msat):skull: - solver for maximum satisfiability.
 - [NanoSAT](https://github.com/vinisilvag/nanosat) :construction: - almost-efficient implementation of the Conflit-Driven Clause Learning (CDCL) framework.
 - [otter_sat](https://github.com/teeaychem/otter_sat) [:package:](https://crates.io/crates/otter_sat) - CDCL SAT solver written for skill and research.
 - [OxiZ](https://github.com/cool-japan/oxiz) [:package:](https://crates.io/crates/oxiz-core)[:package:](https://crates.io/crates/oxiz-mat)[:package:](https://crates.io/crates/oxiz-nlsat)[:package:](https://crates.io/crates/oxiz-opt)[:package:](https://crates.io/crates/oxiz-proof)[:package:](https://crates.io/crates/oxiz-sat)[:package:](https://crates.io/crates/oxiz-solver)[:package:](https://crates.io/crates/oxiz-spacer)[:package:](https://crates.io/crates/oxiz-theories)[:loudspeaker:](https://kitasanio.medium.com/oxiz-0-1-1-why-we-are-re-inventing-the-smt-solver-in-pure-rust-z3-compatible-smt-solver-b5c3139dab1f):diamonds: - this project reimplements [Z3](https://www.microsoft.com/en-us/research/project/z3-3/).
 - [RatSat](https://github.com/qnighy/ratsat) [:package:](https://crates.io/crates/ratsat)[:package:](https://crates.io/crates/ratsat-bin):star::zzz: - reimplementation of MiniSat.
 - [Resolvo](https://github.com/prefix-dev/resolvo) [:package:](https://crates.io/crates/resolvo):star: - fast package resolver (CDCL based SAT solving).
 - [rsat](https://github.com/solhop/rsat) [:package:](https://crates.io/crates/rsat):skull: - SAT Solver.
-- [RsBDD](https://github.com/timbeurskens/rsbdd) - Reduced-order Binary Decision Diagram (RoBDD) SAT solver.
+- [RsBDD](https://github.com/timbeurskens/rsbdd) - reduced-order binary decision diagram (RoBDD) SAT solver.
 - [rust-sat](https://github.com/michaelbeaumont/rust-sat) - SAT solver that accepts input in the DIMACS CNF file format.
 - [rustsat(2)](https://github.com/jamesbornholt/rustsat) :baby_chick::zzz: - toy SAT solver.
 - [sat](https://github.com/KomaEc/sat) - simple CDCL sat solver.
-- [~~satsol~~](https://github.com/vinisilvag/satsol) :recycle::baby_chick: - some SAT solving algorithms for DIMACS inputs.
 - [SAT solver](https://github.com/shin-k-h/SATsolver) :baby_chick::zzz: - SAT solver.
 - [SAT Solver(2)](https://github.com/NVictor2004/SATSolver) :baby_chick: - simple SAT solver.
 - [SAT-MICRO](https://github.com/OCamlPro/sat_micro_rust) [:lab_coat:](https://inria.hal.science/inria-00202831/en) - reimplementation of the SAT-solver described in 'SAT-MICRO: petit mais costaud!'.
@@ -117,6 +116,7 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [SAT-Solver](https://github.com/FWuermse/SAT-Solver) - DPLL and CDCL Solver.
 - [SATCoP](https://github.com/MichaelRawson/satcop) :zzz: - theorem prover for first-order logic based on connection tableau and SAT solving.
 - [Satire](https://github.com/Qwaz/satire) [:package:](https://crates.io/crates/satire):zzz: - educational SAT solver.
+- [~~satsol~~](https://github.com/vinisilvag/satsol) :recycle::baby_chick: - some SAT solving algorithms for DIMACS inputs.
 - [satyrs](https://github.com/jayelm/satyrs) :mortar_board::zzz: - DPLL SAT solver.
 - [scrapsat](https://github.com/togatoga/scrapsat) :zzz: - CDCDL SAT Solver.
 - [screwsat](https://github.com/togatoga/screwsat) [:package:](https://crates.io/crates/screwsat):star: - simple CDCL SAT Solver.
@@ -147,9 +147,9 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [hakim](https://github.com/babaeee/hakim) - hacky interactive theorem prover.
 - [homotopy-rs](https://github.com/homotopy-io/homotopy-rs) [:lab_coat:](https://arxiv.org/abs/1812.10586)[:lab_coat:](https://arxiv.org/abs/1902.03831):diamonds::star: - implementation of homotopy.io proof assistant.
 - [LSTS](https://github.com/Lambda-Mountain-Compiler-Backend/LSTS) [:package:](https://crates.io/crates/lsts):star: - proof assistant that is also a programming language.
-- [minimo](https://github.com/gpoesia/minimo) [:lab_coat:](https://arxiv.org/abs/2407.00695)[:lab_coat:](https://arxiv.org/abs/2211.15864):diamonds::star: - An environment for learning formal mathematical reasoning from scratch.
+- [minimo](https://github.com/gpoesia/minimo) [:lab_coat:](https://arxiv.org/abs/2407.00695)[:lab_coat:](https://arxiv.org/abs/2211.15864):diamonds::star: - an environment for learning formal mathematical reasoning from scratch.
 - [nnoq](https://github.com/pro465/nnoq) - simple theorem prover (nay, verifier) based on functional expression rewriting.
-- [Noq](https://github.com/tsoding/Noq) [:tv:](https://www.youtube.com/playlist?list=PLpM-Dvs8t0VZVE64QKPf6y_TIUwj5nKQ7):star: - Not Coq. Simple expression transformer that is not Coq.
+- [Noq](https://github.com/tsoding/Noq) [:tv:](https://www.youtube.com/playlist?list=PLpM-Dvs8t0VZVE64QKPf6y_TIUwj5nKQ7):star: - not Coq; simple expression transformer that is not Coq.
 - [nyaya](https://github.com/pro465/nyaya) - proof language based on [sequent calculus](https://en.wikipedia.org/wiki/Sequent_calculus) and [Metamath](https://us.metamath.org).
 - [OxiLean](https://github.com/cool-japan/oxilean) [:package:](https://crates.io/crates/oxilean)[:package:](https://crates.io/crates/oxilean-build)[:package:](https://crates.io/crates/oxilean-cli)[:package:](https://crates.io/crates/oxilean-codegen)[:package:](https://crates.io/crates/oxilean-elab)[:package:](https://crates.io/crates/oxilean-kernel)[:package:](https://crates.io/crates/oxilean-lint)[:package:](https://crates.io/crates/oxilean-meta)[:package:](https://crates.io/crates/oxilean-parse)[:package:](https://crates.io/crates/oxilean-runtime)[:package:](https://crates.io/crates/oxilean-std)[:package:](https://crates.io/crates/oxilean-wasm):robot: - theorem prover & dependent type checker inspired by Lean 4.
 - [Poi](https://github.com/advancedresearch/poi) [:package:](https://crates.io/crates/poi):star: - pragmatic point-free theorem prover assistant.
@@ -160,13 +160,13 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 
 #### Misc
 
-- [Avalog](https://github.com/advancedresearch/avalog) [:package:](https://crates.io/crates/avalog):star: - experimental implementation of Avatar Logic with a Prolog-like syntax.
 - [autosat](https://github.com/petersn/autosat-rs) [:package:](https://crates.io/crates/autosat):baby_chick: - automatic conversion of functions to CNF for SAT solving.
+- [Avalog](https://github.com/advancedresearch/avalog) [:package:](https://crates.io/crates/avalog):star: - experimental implementation of Avatar Logic with a Prolog-like syntax.
 - [Axiom Profiler 2.0](https://github.com/viperproject/axiom-profiler-2) [:lab_coat:](https://www.cs.ubc.ca/~alexsumm/papers/BeckerMuellerSummers19.pdf):star: - profiler for exploring and visualizing SMT solver quantifier instantiations.
 - [bootfrost](https://github.com/snigavik/bootfrost) - automated theorem proving program for first-order formulas with extensions.
 - [Caso](https://github.com/advancedresearch/caso) [:package:](https://crates.io/crates/caso) - category Theory Solver for Commutative Diagrams.
 - [cyclegg](https://github.com/nadia-polikarpova/cyclegg):star: - cyclic theorem prover for equational reasoning using egraph.
-- [good_lp](https://github.com/rust-or/good_lp) :star: - Mixed Integer Linear Programming modeler using external solvers.
+- [good_lp](https://github.com/rust-or/good_lp) :star: - mixed integer linear programming modeler using external solvers.
 - [gpp-solver](https://github.com/Ereski/gpp-solver) [:package:](https://crates.io/crates/gpp-solver) - small hybrid push-pull solver/planner that has the best of both worlds.
 - [hoice](https://github.com/hopv/hoice) :star: - ICE-based Constrained Horn Clause (CHC) solver.
 - [INCL Automated Theorem Prover](https://github.com/andob/INCL-automated-theorem-prover) [:book:](https://www.cambridge.org/core/books/an-introduction-to-nonclassical-logic/61AD69C1D1B88006588B26C37F3A788E)[:eyes:](https://andob.io/incl) - multi logic theorem prover based on Graham Priests 2008 book.
@@ -175,26 +175,26 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [lolli](https://github.com/ibrahimcesar/lolli) [:package:](https://crates.io/crates/lolli-cli)[:package:](https://crates.io/crates/lolli-codegen)[:package:](https://crates.io/crates/lolli-core)[:package:](https://crates.io/crates/lolli-extract)[:package:](https://crates.io/crates/lolli-parse)[:package:](https://crates.io/crates/lolli-prove)[:package:](https://crates.io/crates/lolli-viz) - linear logic workbench: parse, prove, extract, and compile linear logic to Rust.
 - [Mikino](https://github.com/OCamlPro/mikino) [:package:](https://crates.io/crates/mikino)[:package:](https://crates.io/crates/mikino_api) - simple induction and BMC engine.
 - [Monotonic-Solver](https://github.com/advancedresearch/monotonic_solver) [:package:](https://crates.io/crates/monotonic_solver):star: - monotonic solver designed to be easy to use with Rust enum expressions.
-- [Nuome](https://github.com/Joosehot/Nuome) - natural-language math solver whose every step names its rule and every answer is checked; proofs from group and ring axioms, no neural network at run time.
+- [Nuome](https://github.com/Joosehot/Nuome) - natural-language math solver with checked steps and proofs from group and ring axioms.
 - [Obvious](https://github.com/hargoniX/obvious) :zzz: - simple little logic solver and calculator.
 - [pocket_prover](https://github.com/advancedresearch/pocket_prover) [:package:](https://crates.io/crates/pocket_prover)[:package:](https://crates.io/crates/pocket_prover-derive):star: - fast, brute force, automatic theorem prover for first order logic.
 - [prover](https://github.com/varqox/prover) :skull: - first-order logic prover.
 - [prover(2)](https://github.com/mverleg/prover) :baby_chick::zzz: - experiment with integer relation prover.
 - [QED Prover](https://github.com/qed-solver/prover) :star:[:lab_coat:](https://www.vldb.org/pvldb/vol11/p1482-chu.pdf) - reimplementation of the Cosette prover in Rust.
 - [reachability_solver](https://github.com/advancedresearch/reachability_solver) [:package:](https://crates.io/crates/reachability_solver) - linear reachability solver for directional edges.
-- [relsat-rs](https://github.com/mmaroti/relsat-rs) :baby_chick: - Experiments with  provers.
+- [relsat-rs](https://github.com/mmaroti/relsat-rs) :baby_chick: - experiments with provers.
 - [Rustplex](https://github.com/mohsenpakzad/rustplex) [:package:](https://crates.io/crates/rustplex) - a linear programming solver based on the Simplex algorithm.
+- [SAT solver ANalyser](https://github.com/SAT-solver-ANalyzer/SATAn) :construction: - toolbox for analyzing performance and runtime characteristics of SAT solvers.
 - [SAT-bench](https://github.com/shnarazk/SAT-bench) - benchmark suit for SAT solvers.
 - [sat_lab](https://github.com/arenaudineau/sat_lab) :baby_chick::construction: - framework for manipulating SAT problems.
-- [SAT solver ANalyser](https://github.com/SAT-solver-ANalyzer/SATAn) :construction: - toolbox for analyzing performance and runtime characteristics of SAT solvers.
 - [scalop](https://github.com/crillab/scalop) [:package:](https://crates.io/crates/scalop) - argumentation solver.
-- [sequentprover](https://github.com/astrobeastie/sequentprover) :baby_chick: - proof search algorithm for boolean formulae.
 - [Sequent solver](https://github.com/Dacit/sequent_prover) :baby_chick::zzz: - simple sequent solver.
+- [sequentprover](https://github.com/astrobeastie/sequentprover) :baby_chick: - proof search algorithm for boolean formulae.
 - [SMTSCOPE](https://github.com/viperproject/smt-scope) [:package:](https://crates.io/crates/smt-scope):star: - automatically analyses and visualises SMT solver execution traces.
 - [stupid-smt](https://github.com/Hoblovski/stupid-smt) :baby_chick::zzz: - SMT library. Mainly project at the verification course in THU.
 - [Tensor Theorem Prover](https://github.com/chanind/tensor-theorem-prover) - first-order logic theorem prover (support unification with approximate vector similarity).
 - [theorem-prover](https://github.com/jchenche/theorem-prover) - implementation of a theorem prover for first-order logic.
-- [Totsu](https://github.com/convexbrain/Totsu) [:package:](https://crates.io/crates/totsu)[:package:](https://crates.io/crates/totsu_f32cuda)[:package:](https://crates.io/crates/totsu_f64lapack)[:package:](https://crates.io/crates/totsu_core)[:package:]():star: - first-order conic solver for convex optimization problems .
+- [Totsu](https://github.com/convexbrain/Totsu) [:package:](https://crates.io/crates/totsu)[:package:](https://crates.io/crates/totsu_f32cuda)[:package:](https://crates.io/crates/totsu_f64lapack)[:package:](https://crates.io/crates/totsu_core):star: - first-order conic solver for convex optimization problems.
 
 ### Verification
 
@@ -205,12 +205,11 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [contracts](https://gitlab.com/karroffel/contracts) [:package:](https://crates.io/crates/contracts):star: - implements "[Design By Contract](https://en.wikipedia.org/wiki/Design_by_contract)" via procedural macros.
 - [Creusot](https://github.com/creusot-rs/creusot) :star::fire: - tool for deductive verification of Rust code.
 - [crux-mir](https://github.com/GaloisInc/crucible/tree/master/crux-mir) :star:[:lab_coat:](https://arxiv.org/abs/2410.18280) - static simulator for Rust programs.
-- [cwe_checker](https://github.com/fkie-cad/cwe_checker) :star: - finds vulnerable patterns in binary executables.
 - [electrolysis](https://github.com/Kha/electrolysis) :star::zzz: - tool for formally verifying Rust programs by transpiling them into the Lean 2 theorem prover.
 - [Flux](https://github.com/flux-rs/flux) [:tv:](https://www.youtube.com/watch?v=k-izcFCHN2o):star:[:lab_coat:](https://arxiv.org/pdf/2207.04034):fire: - refinement type checker for Rust.
 - [Granite](https://github.com/Skasselbard/Granite) :star:[:lab_coat:](https://github.com/Skasselbard/Granite/blob/master/doc/MasterThesis/main.pdf):zzz: - find Deadlocks in Rust with Petri-Net Model checking.
 - [Hax](https://github.com/cryspen/hax) [:package:](https://crates.io/crates/cargo-hax):star:[:lab_coat:](https://eprint.iacr.org/2025/142) - tool for high assurance translations of a large subset of Rust into formal languages (F*, Rocq, ...).
-- [inlean](https://github.com/shergin/inlean) - write Lean 4 functions and proofs inside Rust code; `cargo build` checks the proofs and compiles the functions to plain Rust.
+- [inlean](https://github.com/shergin/inlean) - write Lean 4 functions and proofs in Rust code; `cargo build` checks them and compiles to plain Rust.
 - [Kani](https://github.com/model-checking/kani) [:package:](https://crates.io/crates/kani-verifier):star:[:lab_coat:](https://cs.wellesley.edu/~avh/dyn-trait-icse-seip-2022-preprint.pdf):fire: - bit-precise model-checker, ensures that unsafe Rust code is actually safe.
 - [Liquid Rust](https://github.com/fan-tom/liquid-rust) :star::zzz: - implement Liquid Types type checker.
 - [lockbud](https://github.com/CodeSentryAI/lockbud) :star:[:lab_coat:](https://songlh.github.io/paper/rust-study.pdf) - statically detect deadlocks bugs for Rust.
@@ -222,7 +221,7 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [MirChecker](https://github.com/lizhuohua/rust-mir-checker) :star:[:lab_coat:](https://www.cse.cuhk.edu.hk/~cslui/PUBLICATION/CCS2021.pdf) - simple static analysis tool.
 - [p4-analyzer](https://github.com/AzureMarker/p4-analyzer) - static analysis tool which checks P4 code for bugs.
 - [Prusti](https://github.com/viperproject/prusti-dev) [:package:](https://crates.io/crates/prusti-contracts)[:package:](https://crates.io/crates/prusti-contracts-proc-macros)[:package:](https://crates.io/crates/prusti-specs)[:package:](https://crates.io/crates/prusti-std):star::fire: - prototype verifier for Rust, built upon the the Viper verification infrastructure.
-- [r2u2_core](https://github.com/R2U2/r2u2/tree/rust-develop) [:package:](https://crates.io/crates/r2u2_core)[:lab_coat:](https://zenodo.org/records/7889284) - Realizable, Reconfigurable, Unobtrusive Unit (R2U2) stream-based runtime verification.
+- [r2u2_core](https://github.com/R2U2/r2u2/tree/rust-develop) [:package:](https://crates.io/crates/r2u2_core)[:lab_coat:](https://zenodo.org/records/7889284) - realizable, reconfigurable, unobtrusive unit (R2U2) stream-based runtime verification.
 - [RefinedRust](https://gitlab.mpi-sws.org/lgaeher/refinedrust-dev) [:lab_coat:](https://dl.acm.org/doi/10.1145/3656422) - type system for high-assurance verification of Rust Programs.
 - [rIC3 Hardware Model Checker](https://github.com/gipsyh/rIC3) [:package:](https://crates.io/crates/rIC3)[:watch:](https://hwmcc.github.io/2024/):star: - high-performance implementation of the IC3/PDR algorithm.
 - [rocq-of-rust](https://github.com/formal-land/rocq-of-rust) :star: - formal verification for Rust.
@@ -241,11 +240,10 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [VeriWasm](https://github.com/PLSysSec/veriwasm) [:package:](https://crates.io/crates/veriwasm):star:[:lab_coat:](https://cseweb.ucsd.edu/~dstefan/pubs/johnson:2021:veriwasm.pdf) - SFI verifier of Wasm binaries.
 - [verus](https://github.com/verus-lang/verus) :star::fire:[:tv:](https://www.youtube.com/watch?v=ZZTk-zS4ZCY)[:lab_coat:](https://arxiv.org/abs/2303.05491) - verified subset of Rust for low-level systems code.
 - [vostd](https://github.com/asterinas/vostd) - formal verification of Asterinas OSTD with Verus.
-- [Xori](https://github.com/endgameinc/xori) :star::zzz: - static analysis library for PE32, 32+ and shellcode.
 
 #### Formally verified
 
-- [Blubber](https://github.com/moshthepitt/blubber) [:package:](https://crates.io/crates/blubber)[:package:](https://crates.io/crates/blubber-core)[:package:](https://crates.io/crates/blubber-derive) - growable lists, strings and maps inside a Solana account, edited in place; Verus checks the byte-moving core.
+- [Blubber](https://github.com/moshthepitt/blubber) [:package:](https://crates.io/crates/blubber)[:package:](https://crates.io/crates/blubber-core)[:package:](https://crates.io/crates/blubber-derive) - growable lists, strings and maps in a Solana account, edited in place; Verus checks the core.
 - [Rust standard library verification](https://github.com/model-checking/verify-rust-std) [:tv:](https://timclicks.dev/podcast/rahul-kumar-why-verify-rusts-stdlib):star: - verifying the Rust standard library.
 - [verdict](https://github.com/secure-foundations/verdict) [:package:](https://crates.io/crates/verdict)[:lab_coat:](https://zhengyao.page/papers/verdict.pdf)[:watch:](https://github.com/secure-foundations/verdict-bench) - end-to-end formally verified X.509 certificate validation library.
 - [verified-memory-allocator](https://github.com/verus-lang/verified-memory-allocator):star: - a memory allocator verified with Verus.
@@ -265,18 +263,18 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [Legalis-RS](https://github.com/cool-japan/legalis) [:package:](https://crates.io/crates/legalis-verifier) - formal verification for Legalis-RS legal statutes.
 - [Metamath-knife](https://github.com/metamath/metamath-knife) [:package:](https://crates.io/crates/metamath-rs):star: - verify Metamath proofs.
 - [Mist](https://github.com/oeb25/mist) - userfriendly verification frontend language.
-- [Mizar proof checker](https://github.com/digama0/mizar-rs) :star: - Alternative [Mizar](http://mizar.org) proof checker.
+- [Mizar proof checker](https://github.com/digama0/mizar-rs) :star: - alternative [Mizar](http://mizar.org) proof checker.
 - [pocket_prover-set](https://github.com/advancedresearch/pocket_prover-set) [:package:](https://crates.io/crates/pocket_prover-set) - base logical system for PocketProver to reason about set properties.
 - [rate](https://github.com/krobelus/rate) [:package:](https://crates.io/crates/rate)[:package:](https://crates.io/crates/rate-common)[:package:](https://github.com/krobelus/rate)[:package:](https://crates.io/crates/rate-proof-utils)[:package:](https://crates.io/crates/rate-sick-check):diamonds:[:lab_coat:](https://github.com/krobelus/rate-experiments/blob/master/thesis.pdf) - clausal proof checker (DRAT, DPR) for certifying SAT solvers' unsatisfiability results.
 - [rlfsc](https://github.com/alex-ozdemir/rlfsc) [:package:](https://crates.io/crates/rlfsc):zzz: - checker for the LFSC proof language.
-- [rust-metamath](https://github.com/jzw2/rust-metamath) :zzz: - Metamath verifier.
+- [rust-metamath](https://github.com/jzw2/rust-metamath) :zzz: - verifier for Metamath.
 - [second_opinion](https://github.com/ammkrn/second_opinion) - verifier for Metamath Zero proof files.
 - [smetamath](https://github.com/sorear/smetamath-rs) [:package:](https://crates.io/crates/smetamath):star::zzz: - parallel and incremental verifier for Metamath databases.
 - [Supervisionary](https://github.com/DominicPM/supervisionary) [:tv:](https://www.youtube.com/watch?v=4iOTl-XowAo)[:lab_coat:](https://dominicpm.github.io/publications/mulligan-supervisionary-2022.pdf) - experimental proof-checking system for Gordon's higher-order logic.
 - [t3p](https://github.com/skbaek/tesc/tree/master/t3p-rs) - optimized TESC (Theory-Extensible Sequent Calculus) verifier.
 - [Temporal Verifier](https://github.com/flyvy-verifier/flyvy) :star: - framework for temporal verification based on first-order linear-time temporal logic.
 - [verifiable-controllers](https://github.com/anvil-verifier/anvil) :star: - framework to build practical, formally verified, cluster management controllers.
-- [Verifier](https://github.com/trivial-rs/verifier) [:package:](https://crates.io/crates/trivial-verifier):zzz: - Trivial proof verifier - an interface to the Metamath Zero kernel.
+- [Verifier](https://github.com/trivial-rs/verifier) [:package:](https://crates.io/crates/trivial-verifier):zzz: - trivial proof verifier - an interface to the Metamath Zero kernel.
 
 ### Libraries
 
@@ -307,9 +305,9 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 
 #### Bindings
 
-- [bddminisat-sys]() [:package:](https://crates.io/crates/bddminisat-sys) - FFI bindings to [bdd_minisat_all](http://www.sd.is.uec.ac.jp/toda/code/cnf2obdd.html), a BDD-based AllSAT solver.
-- [boolector](https://github.com/cdisselkoen/boolector-rs) [:package:](https://crates.io/crates/boolector) - safe high-level bindings for the [Boolector](https://boolector.github.io) SMT solver.
+- [bddminisat-sys](https://crates.io/crates/bddminisat-sys) [:package:](https://crates.io/crates/bddminisat-sys) - FFI bindings to [bdd_minisat_all](http://www.sd.is.uec.ac.jp/toda/code/cnf2obdd.html), a BDD-based AllSAT solver.
 - [bitwuzla-sys](https://github.com/fatemender/bitwuzla-sys) [:package:](https://crates.io/crates/bitwuzla-sys) - low-level bindings for the [Bitwuzla](https://bitwuzla.github.io) SMT solver.
+- [boolector](https://github.com/cdisselkoen/boolector-rs) [:package:](https://crates.io/crates/boolector) - safe high-level bindings for the [Boolector](https://boolector.github.io) SMT solver.
 - [boolector-sys](https://github.com/fatemender/boolector-sys) [:package:](https://crates.io/crates/boolector-sys) - low-level bindings for the [Boolector](https://boolector.github.io) SMT solver.
 - [cadical-rs](https://github.com/mmaroti/cadical-rs) [:package:](https://crates.io/crates/cadical) - bindings for the CaDiCaL SAT solver.
 - [cadical-sys](https://github.com/sirandreww/cadical-sys) [:package:](https://crates.io/crates/cadical-sys) - almost complete safe and unsafe bindings for the CaDiCal SAT solver.
@@ -324,7 +322,7 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [highs](https://github.com/rust-or/highs) [:package:](https://crates.io/crates/highs) - safe rust bindings for the [HiGHS](https://highs.dev) linear programming solver.
 - [highs-sys](https://github.com/rust-or/highs-sys) [:package:](https://crates.io/crates/highs-sys) - bindings for the [HiGHS](https://highs.dev) linear programming solver.
 - [IPASIR](https://github.com/robbepop/ipasir-rs) [:package:](https://crates.io/crates/ipasir):zzz: - FFI bindings for the IPASIR incremental SAT solver interface.
-- [Ipasir-loading]() [:package:](https://crates.io/crates/ipasir-loading) - load shared libraries of IPASIR compatible SAT solvers.
+- [Ipasir-loading](https://github.com/crillab/ipasir-loading) [:package:](https://crates.io/crates/ipasir-loading) - load shared libraries of IPASIR compatible SAT solvers.
 - [isabelle-client](https://github.com/lotzk/rust-isabelle-client) [:package:](https://crates.io/crates/isabelle-client) - client to interact with an [Isabelle](https://isabelle.in.tum.de) server.
 - [Kissat-rs](https://github.com/firefighterduck/kissat-rs) [:package:](https://crates.io/crates/kissat) - bindings for the Kissat SAT solver.
 - [lean-sys](https://github.com/digama0/lean-sys) [:package:](https://crates.io/crates/lean-sys):star: - bindings to [Lean 4](https://github.com/leanprover/lean4)'s C API.
@@ -381,7 +379,6 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [epilog](https://github.com/ray-kast/epilog) [:package:](https://crates.io/crates/epilog):zzz: - collection of Prolog-like tools for inference logic.
 - [FALL](https://github.com/remexre/fall) [:package:](https://crates.io/crates/fall):zzz: - easily embeddable, futures-friendly logic engine.
 - [foliage](https://github.com/potassco/foliage) [:package:](https://crates.io/crates/foliage):zzz: - first-order logic with integer arithmetics.
-- [fuzzylogic](https://github.com/weirdsmiley/fuzzylogic) [:package:](https://crates.io/crates/fuzzylogic) - provides operations and inference for fuzzy set theory.
 - [Joker Calculus](https://github.com/advancedresearch/joker_calculus) [:package:](https://crates.io/crates/joker_calculus) -  implementation of Joker Calculus in Rust.
 - [Kravanenn](https://github.com/ppedrot/kravanenn) :star::zzz: - set of tools for Coq.
 - [logic-lang](https://github.com/logic-lang/logic) [:package:](https://crates.io/crates/logic-lang) - structural logic based on equivalence graphs.
@@ -395,9 +392,8 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [moniker](https://github.com/brendanzab/moniker) [:package:](https://crates.io/crates/moniker)[:package:](https://crates.io/crates/moniker-derive):star::zzz: - automagical variable binding library.
 - [nanoda](https://github.com/ammkrn/nanoda) :star::skull: - became nanoda-lib.
 - [nanoda_lib](https://github.com/ammkrn/nanoda_lib) :star: - type inference/checking functionality based on the Lean theorem prover.
-- [nnf](https://github.com/night-crawler/nnf) [:package:](https://crates.io/crates/nnf) - Negation Normal Form manipulation library.
-- [polytype](https://github.com/lorepozo/polytype-rs) [:package:](https://crates.io/crates/polytype):star: - Hindley-Milner polymorphic typing system.
-- [program-induction](https://github.com/lorepozo/program-induction) [:package:](https://crates.io/crates/programinduction):star: - library for program induction and learning representations.
+- [nnf](https://github.com/night-crawler/nnf) [:package:](https://crates.io/crates/nnf) - negation normal form manipulation library.
+- [polytype](https://github.com/lorepozo/polytype-rs) [:package:](https://crates.io/crates/polytype):star: - polymorphic typing system with Hindley-Milner type inference.
 - [ruler](https://github.com/uwplse/ruler) :diamonds::star:[:lab_coat:](https://dl.acm.org/doi/10.1145/3485496) - rewrite rule inference using equality saturation.
 - [Rust First Order Logic](https://github.com/BenRogersNewsome/First-Order-Logic) [:package:](https://crates.io/crates/first_order_logic) - syntax of First Order Logic with self-consistent logical assertions.
 - [rust-nbe-for-mltt](https://github.com/brendanzab/rust-nbe-for-mltt) :star: - normalization by evaluation for Martin-Löf Type Theory with dependent records.
@@ -410,10 +406,9 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [sat_toasty_helper](https://github.com/Nathan-Fenner/sat_toasty_helper) [:package:](https://crates.io/crates/sat_toasty_helper) - convenient way to write and solve SAT constraints.
 - [Satoxid](https://github.com/neuring/satoxid) [:package:](https://crates.io/crates/satoxid) - library to help with encoding SAT problems.
 - [smt2utils](https://github.com/facebookarchive/smt2utils) [:package:](https://crates.io/crates/smt2parser)[:package:](https://crates.io/crates/smt2patch)[:package:](https://crates.io/crates/smt2proxy)[:package:](https://crates.io/crates/z3tracer):skull: - libraries and tools for the SMT-LIB-2 standard.
-- [smtlib-syntax](https://github.com/keks/smtlib-rs) [:package:](https://crates.io/crates/smtlib-syntax) - syntactic types the  for the SMT-LIB 2.6 spec. Meant for code generation, not parsing.
+- [smtlib-syntax](https://github.com/keks/smtlib-rs) [:package:](https://crates.io/crates/smtlib-syntax) - syntactic types for the SMT-LIB 2.6 spec. Meant for code generation, not parsing.
 - [term-rewriting-rs](https://github.com/joshrule/term-rewriting-rs) [:package:](https://crates.io/crates/term_rewriting):star::zzz: - representing, parsing, and computing with first-order term rewriting systems.
-- [tribool](https://github.com/novacrazy/rust-tribool) [:package:](https://crates.io/crates/tribool):zzz: - three-valued logic.
-- [The Trivial Metamath Zero kernel](https://github.com/trivial-rs/kernel) [:package:](https://crates.io/crates/trivial-kernel):zzz: - Metamath Zero kernel for Trivial.
+- [The Trivial Metamath Zero kernel](https://github.com/trivial-rs/kernel) [:package:](https://crates.io/crates/trivial-kernel):zzz: - a Metamath Zero kernel for Trivial.
 - [Whisper](https://github.com/sdleffler/whisper) :star::zzz: - logic Programming DSL.
 - [xmt-lib](https://github.com/pcarbonn/xmtlib) [:package:](https://crates.io/crates/xmt-lib) - grounder for SMT solvers.
 - [Yaspar-IR](https://github.com/yaspar-org/yaspar-ir) [:package:](https://crates.io/crates/yaspar-ir) - provides a few representations of SMT scripts and other functionalities.
@@ -423,7 +418,7 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 *There is [numerous](https://github.com/search?l=Rust&q=tapl&type=Repositories) implementations of TAPL [:book:](https://www.cis.upenn.edu/~bcpierce/tapl), we keep only the most popular and keep an eye on implementations that worth attention.*
 
 - [harrison-rust](https://github.com/aetilley/harrison-rust) [:book:](https://www.cl.cam.ac.uk/~jrh13/atp/):star: - library for SAT solving and automated theorem proving derived from the book.
-- [logic-rs](https://github.com/ixjf/logic-rs) [:book:](https://ruccs.rutgers.edu/lepore-meaning-and-argument/lepore-about-the-book):star::zzz: - parser of relational predicate logic & truth tree solver
+- [logic-rs](https://github.com/ixjf/logic-rs) [:book:](https://ruccs.rutgers.edu/lepore-meaning-and-argument/lepore-about-the-book):star::zzz: - parser of relational predicate logic & truth tree solver.
 - [plar-rs](https://github.com/nikomatsakis/plar-rs) [:book:](https://www.cl.cam.ac.uk/~jrh13/atp/):zzz:[:ghost:](https://github.com/newca12/plar-rs) - exploring John Harrison's Handbook of Practical Logic and Automated Reasoning.
 - [program-proofs-prusti](https://github.com/viperproject/program-proofs-prusti) [:book:](https://program-proofs.com/) - examples and exercises from the book Program Proofs by K. Rustan M. Leino.
 - [tapl](https://github.com/v4kst1z/tapl) :zzz: - implementation of TAPL.
@@ -432,7 +427,7 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [The Little Prover](https://github.com/mbillingr/the-little-prover) [:book:](https://mitpress.mit.edu/9780262330572/the-little-prover) - transpiled J-Bob assistant & GUI frontend.
 - [the-little-typer](https://github.com/mbillingr/the-little-typer) [:book:](https://mitpress.mit.edu/9780262536431/the-little-typer) - a Rust take on D.Friedman's book.
 - [tnt](https://github.com/SymmetricChaos/tnt) [:book:](https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach)[:package:](https://crates.io/crates/tnt) - implementation of Hofstader's "Typographical Number Theory" from the book Gödel, Escher & Bach.
-- [types-and-programming-languages](https://github.com/lazear/types-and-programming-languages) :star::zzz: - Exercises from TAPL textbook + extras! (Chap 5-7,9-10)
+- [types-and-programming-languages](https://github.com/lazear/types-and-programming-languages) :star::zzz: - exercises from TAPL textbook + extras! (Chap 5-7,9-10).
 
 ## Programming Language
 
@@ -450,14 +445,14 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [minitt-rs](https://github.com/owo-lang/minitt-rs) [:package:](https://crates.io/crates/minitt)[:package:](https://crates.io/crates/minitt-util):star::skull: - became Voile.
 - [Narc](https://github.com/owo-lang/narc-rs) [:package:](https://crates.io/crates/nar):star::zzz: - dependently-typed programming language with Agda style dependent pattern matching.
 - [norem-lang](https://github.com/AntonPing/norem-lang) - pure functional programming language with automatic verification and effect system.
-- [Pika](https://github.com/naalit/pika) :star::construction: - small, performance-oriented, dependently typed ML with algebraic effects and unboxed types..
+- [Pika](https://github.com/naalit/pika) :star::construction: - small, performance-oriented, dependently typed ML with algebraic effects and unboxed types.
 - [Pikelet](https://github.com/pikelet-lang/pikelet) [:package:](https://crates.io/crates/pikelet):star::zzz: - small, functional, dependently typed programming language.
 - [proto-vulcan](https://github.com/terohuttunen/proto-vulcan) [:package:](https://crates.io/crates/proto-vulcan)[:package:](https://crates.io/crates/proto-vulcan-macros) - miniKanren-family relational logic programming language.
 - [reckon](https://github.com/adam-mcdaniel/reckon) :star: - programming language designed for reasoning tasks, proof checking, and logical inferencing.
 - [rooc](https://github.com/Specy/rooc) :mortar_board::star: - a language for compiling formal mathematical models into static models.
 - [Rust pi-forall](https://github.com/sourcedennis/rust-pi-forall) [:lab_coat:](https://github.com/sweirich/pi-forall/blob/2022/doc/oplss.pdf) - partial re-implementation of pi-forall.
 - [Scryer Prolog](https://github.com/mthom/scryer-prolog) [:package:](https://crates.io/crates/scryer-prolog):star: - modern Prolog implementation.
-- [SMT-language](https://github.com/DavidD12/smt-lang) [:package:](https://crates.io/crates/smt-lang) - Sat Modulo Theory Language.
+- [SMT-language](https://github.com/DavidD12/smt-lang) [:package:](https://crates.io/crates/smt-lang) - SAT modulo theory language.
 - [stupid-see](https://github.com/Hoblovski/stupid-see) :baby_chick::zzz: - symbolic execution engine. Mainly targeted at the verification course in THU.
 - [tako](https://github.com/Cypher1/tako) -  experimental programming language for ergonomic software verification.
 - [TIP](https://github.com/v4kst1z/TIP) :baby_chick::zzz: - programming language aimed at teaching fundamental concepts of static program analysis.
@@ -478,19 +473,19 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 
 - [blc](https://github.com/ljedrz/blc) [:package:](https://crates.io/crates/blc):zzz: - implementation of the binary lambda calculus.
 - [Closure Calculus](https://github.com/advancedresearch/closure_calculus) [:package:](https://crates.io/crates/closure_calculus)[:lab_coat:](https://dl.acm.org/doi/abs/10.1145/3294032.3294085):zzz: - library for Barry Jay's Closure Calculus.
+- [lalrpop-lambda](https://github.com/nixpulvis/lalrpop-lambda) [:package:](https://crates.io/crates/lalrpop-lambda):star: - λ-calculus grammar/interpretor written using LALRPOP and `λ!`.
 - [lam](https://github.com/pro465/lam) - lambda calculus evaluator.
 - [Lamb](https://github.com/Carnagion/lamb) [:package:](https://crates.io/crates/lamb):mortar_board: - implementation of the pure untyped lambda calculus in modern, safe Rust.
 - [lambash](https://github.com/nixpulvis/lambash) [:package:](https://crates.io/crates/lambash):zzz: - λ-calculus shell.
+- [Lambda Shell](https://github.com/jzbor/lash) [:package:](https://crates.io/crates/lash) - simple REPL shell for untyped lambda expressions.
 - [~~lambda_calc~~](https://gitlab.com/mcmfb/lambda-calculator) [:package:](https://crates.io/crates/lambda_calc):recycle: - command-line untyped lambda calculus interpreter.
 - [lambda_calculus](https://github.com/ljedrz/lambda_calculus) [:package:](https://crates.io/crates/lambda_calculus):star: - simple, zero-dependency implementation of pure lambda calculus in safe Rust.
 - [lambda_calculus](https://github.com/thomasdziedzic/lambda_calculus) :zzz: - lambda calculus with antlr grammar.
 - [lambdacube](https://github.com/felixzhuologist/lambdacube) :construction::zzz: - implementation of the lambda cube (and other type stuff).
-- [Lambda Shell](https://github.com/jzbor/lash) [:package:](https://crates.io/crates/lash) - simple REPL shell for untyped lambda expressions.
 - [Lambdascript](https://github.com/chuckcscccl/lambdascript) - educational tool illustrating beta reduction of untyped lamba terms.
 - [Lamcal](https://github.com/haraldmaida/lamcal) [:package:](https://crates.io/crates/lamcal)[:package:](https://crates.io/crates/lamcal-repl):zzz: - lambda calculus parser and evaluator and a separate command line REPL.
-- [lalrpop-lambda](https://github.com/nixpulvis/lalrpop-lambda) [:package:](https://crates.io/crates/lalrpop-lambda):star: - λ-calculus grammar/interpretor written using LALRPOP and `λ!`.
 - [Pun Calculus](https://github.com/andrew-johnson-4/PunCalculus) [:package:](https://crates.io/crates/punc) - variant of Typed Lambda Calculus with generalized variable punning (ad-hoc polymorphism).
-- [RLCI](https://github.com/orsinium-labs/rlci) :star: - Overly-documented Lambda Calculus Interpreter.
+- [RLCI](https://github.com/orsinium-labs/rlci) :star: - overly-documented lambda calculus interpreter.
 - [type-theory](https://github.com/segeljakt/type-theory) :star: - typed λ-calculus.
 
 ## Propositional logic
@@ -500,19 +495,19 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [hooo](https://github.com/advancedresearch/hooo) [:package:](https://crates.io/crates/hooo) - propositional logic with exponentials (HOOO EP).
 - [implies](https://github.com/armaan-rashid/implies) [:package:](https://crates.io/crates/implies) - storing logical formulas as parse trees and performing complex operations on them.
 - [logic](https://github.com/nextzhou/logic) [:package:](https://crates.io/crates/logic):baby_chick::zzz: - crate for propositional logic.
-- [logic-resolver](https://github.com/gustafla/logic-resolver) :baby_chick::zzz: - toy implementation of resolution for propositional logic.
 - [Logic Tracer](https://github.com/Yrrrrrf/logic_tracer) [:package:](https://crates.io/crates/logic_tracer)[:package:](https://crates.io/crates/digital)[:package:](https://crates.io/crates/proposition) - reads a logical proposition and interprets it to build the truth table and the AST.
+- [logic-resolver](https://github.com/gustafla/logic-resolver) :baby_chick::zzz: - toy implementation of resolution for propositional logic.
 - [mini-prop](https://github.com/emilHof/mini-prop) [:package:](https://crates.io/crates/mini-prop) - CLI tool for parsing and processing LaTex formatted propositional statements.
 - [plc](https://github.com/trolleyman/plc) :zzz: - propositional logic calculator.
 - [Plogic](https://github.com/Janko-dev/plogic) :star: - propositional logic evaluator and rule-based pattern matcher.
 - [Prop](https://github.com/advancedresearch/prop) [:package:](https://crates.io/crates/prop):star: - library for theorem proving with Intuitionistic Propositional Logic.
+- [prop_tune](https://github.com/emilHof/prop_tune) [:package:](https://crates.io/crates/prop_tune)[:package:](https://crates.io/crates/prop_tune_core)[:package:](https://crates.io/crates/prop_tune_macro) - library for working with Logical Propositions.
 - [Propositional Logic](https://github.com/PawelJastrzebski/propositional) [:package:](https://crates.io/crates/propositional):mortar_board: - propositional Logic Library.
 - [Propositional logic evaluator](https://github.com/KhaledHosseini/propositional-logic) [:package:](https://crates.io/crates/boolean-logic) - propositional logic evaluator (truth tables for propositional expressions).
 - [Propositional Tableaux Solver](https://github.com/jieyouxu/propositional-tableau-solver-rs) [:package:](https://crates.io/crates/propositional-tableau-solver-rs):zzz: - solver using the propositional tableaux method.
-- [prop_tune](https://github.com/emilHof/prop_tune) [:package:](https://crates.io/crates/prop_tune)[:package:](https://crates.io/crates/prop_tune_core)[:package:](https://crates.io/crates/prop_tune_macro) - library for working with Logical Propositions.
 - [raa_tt](https://github.com/jsinger67/raa_tt) [:package:](https://crates.io/crates/raa_tt) - prover for sentences of propositional calculus.
 - [Resolution Prover](https://github.com/ExcaliburZero/resolution-prover) :zzz: - resolution prover library for propositional logic.
-- [resolution-prover](https://github.com/arbaregni/resolution-prover) :zzz: - Uses propositional resolution to prove statements and proofs on discord.
+- [resolution-prover](https://github.com/arbaregni/resolution-prover) :zzz: - uses propositional resolution to prove statements and proofs on discord.
 - [rs-logik](https://github.com/SolarLiner/rs-logik) [:ghost:](https://github.com/newca12/rs-logik) - propositional logic interpreter.
 - [rust-proplogic-toylang](https://github.com/SnO2WMaN/rust-proplogic-toylang) :baby_chick: - toy language for Propositional Logic.
 - [rusty-logic](https://github.com/mcheatham/rusty-logic) :baby_chick::zzz: - propositional logic analysis.
@@ -524,17 +519,17 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 
 - [Croissant](https://github.com/super7ramp/croissant) - crossword solver backed by various SAT solvers.
 - [formal-systems-learning-rs](https://github.com/joshrule/formal-systems-learning-rs) :zzz: - simulations to learn formal systems as typed first-order term rewriting systems.
-- [Hashi - Bridges Puzzle](https://github.com/NoelHuibers/Hashiwokakero) - Hashi Puzzle (aka Bridges) solver.
+- [Hashi - Bridges Puzzle](https://github.com/NoelHuibers/Hashiwokakero) - solver for Hashi (aka Bridges) puzzles.
 - [inf402](https://github.com/edgarogh/inf402) - SAT-solver-based takuzu solver.
-- [Junglefowl](https://github.com/wrsturgeon/junglefowl) [:package:](https://crates.io/crates/junglefowl)[:package:](https://crates.io/crates/junglefowl-macros) - runs Peano arithmetic on Rust types, verified at compile time..
+- [Junglefowl](https://github.com/wrsturgeon/junglefowl) [:package:](https://crates.io/crates/junglefowl)[:package:](https://crates.io/crates/junglefowl-macros) - runs Peano arithmetic on Rust types, verified at compile time.
 - [list-routine-learning-rs](https://github.com/joshrule/list-routine-learning-rs) :zzz: - to learn typed first-order term rewriting systems that perform list routines.
-- [logical_tui](https://github.com/antoKeinanen/logical_tui) :baby_chick: - tui for  [logical_solver](https://github.com/antoKeinanen/logical_solver-rs).
+- [logical_tui](https://github.com/antoKeinanen/logical_tui) :baby_chick: - tui for [logical_solver](https://github.com/antoKeinanen/logical_solver-rs).
 - [Minimal models](https://github.com/jix/minimal_models_example) :zzz: - uses a SAT solver to find minimal partial assignments that are model of a CNF formula.
 - [n-queens-sat](https://github.com/erohkohl/n-queens-sat) :zzz: - modelling n-queens problem as conjunctive normal form and solving it with DPLL algorithm.
 - [nonogrid](https://github.com/tsionyx/nonogrid) [:package:](https://crates.io/crates/nonogrid) - lightning fast nonogram solver.
 - [Relog](https://github.com/andrew-johnson-4/InPlace) - implementation of several strongly-normalizing string rewriting systems.
 - [roq](https://github.com/wgoodall01/roq) [:package:](https://crates.io/crates/roq)[:package:](https://crates.io/crates/roq_derive) - proc-macro Coq code generation and proof automation.
-- [rummy_to_sat ](https://github.com/neuring/rummy_to_sat) - implementation of a solver for [Rummy](https://en.wikipedia.org/wiki/Rummy).
+- [rummy_to_sat](https://github.com/neuring/rummy_to_sat) - implementation of a solver for [Rummy](https://en.wikipedia.org/wiki/Rummy).
 - [rust-z3-practice](https://github.com/salmans/rust-z3-practice) :zzz: - solving a number of SAT problems using Z3.
 - [Satisfaction](https://github.com/tchaumeny/satisfaction) [:lab_coat:](https://www.phys.ens.psl.eu/~cocco/Articles/a14.pdf) - investigate phase transitions in k-SAT problems.
 - [sudoku_sat](https://github.com/shnarazk/sudoku_sat) - solve Sudoku variants with SAT solvers.
@@ -677,7 +672,6 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [Kurt Ehlert](https://github.com/kehlert) - ellp.
 - [Trevor Elliott](https://github.com/elliottt) - auto, easy-smt.
 - [endeav0r](https://github.com/endeav0r) - falcon-z3.
-- [Enkelmann](https://github.com/Enkelmann) - cwe_checker.
 - [Aodhnait Étaín](https://aodhneine.github.io) - Esther.
 - [Michael Färber](https://cl-informatik.uibk.ac.at/users/mfaerber) - CoP, Kontroli, Lambda Term Parsing, meancop, research notebook about improving with Rust the performance of nonclausal automated theorem provers.
 - [Nathan Fenner](https://github.com/Nathan-Fenner) - sat_toasty_helper.
@@ -759,12 +753,10 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [Kevin Lotz](https://github.com/lotzk) - isabelle-client, smt-str.
 - [Andrew Luka](https://github.com/sirandreww) - cadical-sys.
 - [Patrick Lühne](https://www.luehne.de) - anthem, foliage.
-- [Michael Madden](https://github.com/mikemadden42) - Xori.
 - [Scott J Maddox](https://github.com/scottjmaddox) - Untyped Concatenative Calculus, Untyped Multistack Concatenative Calculus.
 - [Indraneel Mahendrakumar](https://github.com/Carnagion) - Lamb.
 - [Harald Maida](https://github.com/haraldmaida) - Lamcal.
 - [Krzysztof Małysa](https://github.com/varqox) - ~~prover~~.
-- [Manas](https://github.com/weirdsmiley) - fuzzylogic.
 - [MarcoTz](https://github.com/MarcoTz) - TAPL Implementations.
 - [Miklos Maroti](https://www.math.u-szeged.hu/~mmaroti/) - cadical-rs, relsat-rs, uasat-rs.
 - [marshtompsxd](https://github.com/marshtompsxd) - verifiable-controllers.
@@ -777,7 +769,7 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [Alexander Mishunin](https://github.com/mishun) - minisat-rust.
 - [Proloy Mishra](https://github.com/pro465) - lam, nnoq, nyaya.
 - [Bruce Mitchener](https://github.com/waywardmonkeys) - z3.
-- [Lucas Morales](https://lucasem.com) - polytype, program-induction.
+- [Lucas Morales](https://lucasem.com) - polytype.
 - [Jesse Mu](https://github.com/jayelm) - satyrs.
 - [Dominic Mulligan](https://dominicpm.github.io) - Supervisionary.
 - [Jon Nadal](https://github.com/jonnadal) - Stateright.
@@ -854,7 +846,6 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [Hitoshi Togasaki](https://github.com/togatoga) - scrapsat, screwsat.
 - [Callum Tolley](https://github.com/trolleyman) - plc.
 - [William Towler](https://github.com/MrWoafer) - type-proof.
-- [Aaron Trent](https://github.com/novacrazy) - tribool.
 - [Sebastian Ullrich](https://twitter.com/derKha) - A Formal Verification of Rust's Binary Search Implementation, electrolysis, Simple Verification of Rust Programs via Functional Purification.
 - [V4kst1z](https://github.com/v4kst1z) - tapl, TIP.
 - [Alexa VanHattum](https://github.com/avanhatt) - Artifact Evaluation: Kani Rust Verifier (Kani).
