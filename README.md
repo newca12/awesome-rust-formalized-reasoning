@@ -434,6 +434,7 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [beta](https://github.com/ReubenHillyard/beta) - dependently-typed programming language, aiming to support a cubical interpretation of univalence.
 - [egglog](https://github.com/egraphs-good/egglog) [:package:](https://crates.io/crates/egglog):star:[:lab_coat:](https://arxiv.org/abs/2304.04332) - language that combines the benefits of equality saturation and datalog.
 - [Fathom](https://github.com/yeslogic/fathom) [:package:](https://crates.io/crates/fathom):star::construction: - declarative data definition language for formally specifying binary data formats.
+- [Guizo](https://github.com/cfigueiroa/guizo) [:eyes:](https://guizo-lang.org/check/):fire::robot: - rust-like language with machine-checked proofs, a fork of Rattle.
 - [High-order Virtual Machine (HVM)](https://github.com/HigherOrderCO/HVM2) :star: - massively parallel, optimal functional runtime.
 - [Interaction Calculus](https://github.com/VictorTaelin/Interaction-Calculus) [:package:](https://crates.io/crates/interaction-calculus):star: - programming language (fit the optimal λ-calculus reduction algorithm perfectly).
 - [isotope-prover-experiments](https://gitlab.com/tekne/isotope-prover-experiments) [:lab_coat:](https://gitlab.com/tekne/phd-proposal/-/blob/main/report.tex)[:lab_coat:](https://gitlab.com/isotope-project/msc-thesis/-/blob/master/thesis.tex):skull: - experimental dependently typed language supporting borrow checking.
