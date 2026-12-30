@@ -261,6 +261,7 @@ The purpose of [edla.org](http://www.edla.org) is to promote the state of the ar
 - [Kontroli](https://github.com/01mf02/kontroli-rs) [:package:](https://crates.io/crates/dedukti-parse)[:package:](https://crates.io/crates/kocheck)[:package:](https://crates.io/crates/kontroli):star::diamonds:[:tv:](https://www.youtube.com/watch?v=lLjWBsU_BX0)[:lab_coat:](https://arxiv.org/pdf/2102.08766) - alternative implementation of the logical framework Dedukti.
 - [lean-tui](https://codeberg.org/wvhulle/lean-tui) [:package:](https://crates.io/crates/lean-tui) - standalone TUI infoview for Lean 4 theorem prover.
 - [Legalis-RS](https://github.com/cool-japan/legalis) [:package:](https://crates.io/crates/legalis-verifier) - formal verification for Legalis-RS legal statutes.
+- [maraca](https://github.com/apenugon/maraca) - zero-Bazel package manager, proof verifier, and MCP server for Rattle + AnTT.
 - [Metamath-knife](https://github.com/metamath/metamath-knife) [:package:](https://crates.io/crates/metamath-rs):star: - verify Metamath proofs.
 - [Mist](https://github.com/oeb25/mist) - userfriendly verification frontend language.
 - [Mizar proof checker](https://github.com/digama0/mizar-rs) :star: - alternative [Mizar](http://mizar.org) proof checker.
